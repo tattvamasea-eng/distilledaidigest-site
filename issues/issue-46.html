@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The week every dependency showed its cracks: Nvidia took Jensen Huang back in eleven days, halted server shipments to Southeast Asia, Microsoft declared Code Red after its Microsoft 365 outage, OpenAI proposed common limits for frontier labs, and attackers' AI agents stole the keys that paid for their own hacking.">
+<title>Issue #46 &mdash; The Week Every Dependency Showed Its Cracks | Distilled AI Digest</title>
+<link rel="canonical" href="https://www.distilledaidigest.com/issues/issue-46">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Distilled AI Digest">
+<meta property="og:title" content="The Week Every Dependency Showed Its Cracks | Distilled AI Digest #46">
+<meta property="og:description" content="The week every dependency showed its cracks: Nvidia took Jensen Huang back in eleven days, halted server shipments to Southeast Asia, Microsoft declared Code Red after its Microsoft 365 outage, OpenAI proposed common limits for frontier labs, and attackers' AI agents stole the keys that paid for their own hacking.">
+<meta property="og:url" content="https://www.distilledaidigest.com/issues/issue-46">
+<meta property="og:image" content="https://www.distilledaidigest.com/assets/thumbnail_issue46.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BramForge">
+<meta name="twitter:title" content="The Week Every Dependency Showed Its Cracks | Distilled AI Digest #46">
+<meta name="twitter:description" content="The week every dependency showed its cracks: Nvidia took Jensen Huang back in eleven days, halted server shipments to Southeast Asia, Microsoft declared Code Red after its Microsoft 365 outage, OpenAI proposed common limits for frontier labs, and attackers' AI agents stole the keys that paid for their own hacking.">
+<meta name="twitter:image" content="https://www.distilledaidigest.com/assets/thumbnail_issue46.png">
+<script>document.documentElement.className += ' js';</script>
+<style>
+  :root { --navy:#1C2F50; --gold:#B8862F; --cream:#f5f5f0; --card:#ffffff; --stack:#eef2f8; --ink:#1a1a1a; --muted:#555; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:Georgia,'Times New Roman',serif; background:var(--cream); color:var(--ink); line-height:1.65; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+  nav { background:var(--navy); padding:18px 0 8px; }
+  nav .wrap { display:flex; align-items:center; justify-content:space-between; }
+  nav .brand { color:#fff; font-weight:bold; letter-spacing:1px; font-size:26px; text-decoration:none; }
+  nav .links a { color:#cdd6e6; text-decoration:none; margin-left:18px; font-size:13px; font-family:Arial,sans-serif; }
+  nav .links a:hover { color:#fff; }
+  header.hero { background:var(--navy); color:#fff; padding:12px 0 44px; border-bottom:4px solid var(--gold); }
+  .issue-line { color:var(--gold); font-family:Arial,sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; margin-bottom:14px; }
+  header.hero h1 { font-size:40px; line-height:1.15; margin-bottom:16px; color:#fff; }
+  header.hero .dateline { color:#aebbd2; font-size:15px; margin-bottom:20px; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; }
+  .tags span { border:1px solid var(--gold); color:var(--gold); font-family:Arial,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; padding:5px 11px; border-radius:20px; }
+  .intro { padding:34px 0 10px; }
+  .intro p { margin-bottom:18px; font-size:18px; }
+  .story { background:var(--card); border-left:5px solid var(--gold); padding:30px 30px 28px; margin:26px 0; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+  .story .kicker { font-family:Arial,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); margin-bottom:8px; }
+  .story h2 { font-size:26px; line-height:1.25; color:var(--navy); margin-bottom:16px; }
+  .story p { margin-bottom:15px; }
+  .story p .lead { font-weight:bold; color:var(--navy); }
+  .callout { background:var(--cream); border-left:4px solid var(--navy); padding:16px 18px; margin-top:18px; }
+  .callout .label { font-family:Arial,sans-serif; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--navy); font-weight:bold; margin-bottom:6px; display:block; }
+  .callout p { margin:0; font-size:15px; color:#333; }
+  .section-head { font-family:Arial,sans-serif; font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--gold); margin:44px 0 4px; font-weight:bold; }
+  .quickhits { background:var(--card); border-left:5px solid var(--gold); padding:26px 30px; margin:26px 0; }
+  .quickhits h2 { font-size:24px; color:var(--navy); margin-bottom:6px; }
+  .quickhits .qh-sub { font-family:Arial,sans-serif; font-size:13px; color:var(--muted); margin-bottom:16px; }
+  .quickhits ul { list-style:none; }
+  .quickhits li { margin-bottom:14px; padding-left:16px; position:relative; font-size:15px; }
+  .quickhits li:before { content:"\25B8"; color:var(--gold); position:absolute; left:0; }
+  .stack-grid { display:grid; gap:14px; margin:22px 0; }
+  .stack-card { background:var(--stack); border-radius:6px; padding:18px 20px; }
+  .stack-card .layer { font-family:Arial,sans-serif; font-size:13px; font-weight:bold; color:var(--navy); margin-bottom:6px; }
+  .stack-card p { font-size:14px; margin:0; color:#333; }
+  .agent101 { background:var(--card); border-left:5px solid var(--navy); padding:30px; margin:26px 0; }
+  .agent101 h2 { font-size:24px; color:var(--navy); margin-bottom:16px; }
+  .agent101 p { margin-bottom:15px; }
+  .agent101 p .lead { font-weight:bold; color:var(--navy); }
+  .agent101 .takeaway { font-style:italic; color:var(--navy); border-top:1px solid #ddd; padding-top:14px; margin-top:6px; }
+  .cio { background:var(--card); border-left:5px solid var(--gold); padding:30px; margin:26px 0; }
+  .cio h2 { font-size:24px; color:var(--navy); margin-bottom:16px; }
+  .cio p { margin-bottom:15px; }
+  .cio p .lead { font-weight:bold; color:var(--navy); }
+  .closing { padding:30px 0 10px; font-size:18px; }
+  .closing p { margin-bottom:14px; }
+  .sign { color:var(--navy); font-weight:bold; }
+  footer { background:var(--navy); color:#aebbd2; padding:26px 0; margin-top:40px; font-family:Arial,sans-serif; font-size:13px; }
+  footer a { color:var(--gold); text-decoration:none; }
+  footer .fine { margin-top:8px; font-size:12px; color:#8595b0; }
+  /* Perspective lenses (pilot extended through #40). Without JS: bar hidden, lenses render as collapsed <details>. */
+  .lens-bar { display:none; align-items:center; flex-wrap:wrap; gap:10px 14px; background:var(--card); border:1px solid #e3dccb; border-left:5px solid var(--navy); padding:12px 16px; margin:26px 0 0; font-family:Arial,sans-serif; font-size:13px; }
+  .lens-bar label { font-weight:bold; letter-spacing:1px; text-transform:uppercase; font-size:12px; color:var(--navy); }
+  .lens-bar select { font-size:14px; padding:5px 8px; border:1px solid #c9c2b0; border-radius:4px; background:#fff; color:var(--ink); }
+  .lens-bar .lens-hint { color:var(--muted); }
+  .lens-pointer { display:none; color:var(--navy); font-weight:bold; text-decoration:none; border-bottom:1px solid var(--gold); }
+  html.js .lens-bar { display:flex; }
+  html.js[data-lens="plain"] .lens-pointer { display:inline; }
+  html.js[data-lens="plain"] details.lens-engineer, html.js[data-lens="engineer"] details.lens-plain { display:none; }
+  details.lens { margin-top:14px; border:1px solid #e3dccb; border-radius:4px; background:#faf8f2; }
+  details.lens summary { cursor:pointer; font-family:Arial,sans-serif; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--navy); font-weight:bold; padding:10px 14px; }
+  details.lens p { padding:0 14px 12px; margin:0; font-size:15px; color:#333; }
+  @media (max-width:600px) { header.hero h1 { font-size:30px; } .story,.cio,.agent101,.quickhits { padding:22px 20px; } }
+  details.sources { margin:10px 0 0; border-top:1px solid #ddd; padding-top:14px; font-family:Arial,sans-serif; font-size:13px; color:var(--muted); }
+  details.sources summary { cursor:pointer; font-weight:bold; letter-spacing:1px; text-transform:uppercase; font-size:12px; color:var(--navy); margin-bottom:10px; }
+  details.sources p { margin-bottom:9px; line-height:1.55; }
+  details.sources a { color:var(--navy); }
+
+  /* Subscribe CTA (sub-cta) — in-page Beehiiv form */
+  .sub-cta { font-family:Arial,sans-serif; box-sizing:border-box; }
+  .sub-cta-inline { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 18px; background:#fff; border:1px solid #e3dccb; border-left:4px solid #C9A84C; padding:14px 16px; margin:22px 0; color:#333; line-height:1.5; }
+  .sub-cta-inline p { margin:0; padding:0; flex:1 1 220px; font-size:15px; color:#333; }
+  .sub-cta .sub-form { flex:0 1 340px; min-width:0; max-width:100%; }
+  .sub-cta .sub-form iframe.sub-embed { display:block; width:100%; max-width:100%; height:56px; border:0; }
+  .sub-cta a.sub-btn { display:inline-block; background:#C9A84C; color:#1A2A4A; font-weight:bold; text-decoration:none; padding:10px 20px; border-radius:4px; font-size:14px; white-space:nowrap; border:0; }
+  .sub-cta a.sub-btn:hover { background:#e0bc64; color:#1A2A4A; }
+  .sub-cta-band { background:#1A2A4A; color:#fff; text-align:center; padding:44px 24px; margin:30px 0 12px; border-radius:4px; }
+  .sub-cta-band h2 { font-family:Georgia,serif; font-size:26px; line-height:1.25; color:#fff; margin:0 0 12px; padding:0; border:0; }
+  .sub-cta-band h2 em { color:#C9A84C; font-style:italic; }
+  .sub-cta-band p { color:#F5F0E8; font-size:15px; margin:0 auto 22px; max-width:560px; }
+  .sub-cta-band .sub-form { margin:0 auto; max-width:400px; }
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="https://distilledaidigest.com/" class="brand">Distilled AI Digest</a><div class="links"><a href="https://distilledaidigest.com/">Home</a><a href="https://distilledaidigest.com/archive">Archive</a><a href="https://newsletter.distilledaidigest.com">Subscribe</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+<div class="issue-line">Issue #46 &middot; November 22&ndash;28, 2026</div>
+<h1>The Week Every Dependency Showed Its Cracks</h1>
+<div class="tags">
+  <span>Key-Person Risk</span>
+  <span>Export Controls</span>
+  <span>Cloud Resilience</span>
+  <span>Frontier Limits</span>
+  <span>Agentic Crime</span>
+</div>
+</div></header>
+
+<div class="wrap">
+
+<div class="lens-bar" id="lens-bar">
+<label for="lens-select">Perspective</label>
+<select id="lens-select" aria-describedby="lens-hint">
+  <option value="leader">Leader (default)</option>
+  <option value="plain">In simple terms</option>
+  <option value="engineer">Engineer</option>
+</select>
+<span class="lens-hint" id="lens-hint">Adds a beginner or technical note under each story.</span>
+<a class="lens-pointer" href="#agent101">New to agents? Start with Agent 101 &rarr;</a>
+</div>
+
+<section class="intro">
+<p>Most of the things the AI economy depends on showed a crack this week. Nvidia's board reversed itself on its CEO in eleven days, Nvidia stopped server shipments to four Southeast Asian countries, Microsoft declared a Code Red over the outage that took down Microsoft 365 for most of a day, and OpenAI asked rival labs to agree on limits none of them will cross.</p>
+<p>The common thread is concentration. A handful of people, chips, clouds and labs now carry most of the load, and attackers have noticed: their AI agents are stealing the keys that pay for AI itself. Here is what each development means for the organizations that depend on all of it.</p>
+</section>
+<!-- STORY 1 -->
+<article class="story" id="story-1">
+<div class="kicker">Story 01</div>
+<h2>Nvidia Took Jensen Huang Back in Eleven Days. Speed Won the Vote.</h2>
+<p><span class="lead">What happened:</span> on November 23, Nvidia's board voted unanimously to reinstate Jensen Huang as President, Chief Executive Officer and director, effective immediately, saying it was satisfied with his candor and his ability to lead after a series of meetings with him. Colette Kress goes back to being Chief Financial Officer only. Huang resigned on November 12 (see Issue #44), and only six days before the reversal, board chair Harvey Jones told the November 17 earnings call that the board "does not intend to reinstate Jensen as CEO."</p>
+<p><span class="lead">The number that matters:</span> Wall Street added roughly $1 trillion to Nvidia's market value on his return, according to Fortune. The next day Huang told staff he is in therapy more than an hour a day, apologized for breaking the company's code of conduct, and rejected President Trump's claim that Trump had lobbied for his return. Congressional hearings start December 3, and the US blacklisted Megaspeed, the firm investigators suspect helped Nvidia chips reach China.</p>
+<p><span class="lead">Our read:</span> this is the best-case outcome for those who are optimistic about superintelligence. The market voted for continuity and speed over a long, cautious succession, and keeping AI widely available and lightly regulated matters for the shift toward abundance. The awkward part is how the comeback was cleared: the board says it spoke with top US government officials before deciding, and the President says he is open to pardoning Huang if needed. A comeback approved in Washington is not less government in AI. It is government picking its champion, and that cuts against the open, lightly regulated market the optimists want. Still, while we understand the concerns about Washington's role, we believe its involvement was in America's best interest, given the larger competition with China and the risk that Huang, pushed into a corner, could end up joining hands with Huawei.</p>
+<p><span class="lead">The enterprise angle:</span> key-person risk in the AI supply chain is now a board-level issue, and it did not disappear on November 23. The hearings, the Megaspeed investigation and export enforcement are all still running. If your roadmap depends on one chip vendor, ask for its succession and export-compliance disclosures at the next review, and keep at least one workload proven on a second platform.</p>
+<div class="callout"><span class="label">&#9612; The Signal</span><p>Markets will forgive a founder fast when the alternative is slowing down. Your planning should not assume that every supplier gets the same second chance.</p></div>
+<details class="lens lens-plain"><summary>In simple terms</summary><p>Nvidia makes most of the chips that power AI. Its boss quit after a scandal, and less than two weeks later the company asked him back. Investors cheered, but the questions that made him quit are still being investigated.</p></details>
+<details class="lens lens-engineer"><summary>Under the Hood</summary><p>Nothing in the hardware roadmap changed with the reinstatement. The engineering risk is in the software stack: code tied to one vendor's tools is hard to move. Keep a portability path, such as models tested on a second accelerator family, so a vendor shock becomes a cost question rather than an outage.</p></details>
+</article>
+<div class="sub-cta sub-cta-inline"><p>Reading this on the site? Get every issue in your inbox on Sunday, free.</p><div class="sub-form"><iframe class="sub-embed" src="https://subscribe-forms.beehiiv.com/v3/forms/8a0fc263-5054-46cc-af3c-08eb30fd3775?layout=slim" title="Subscribe to Distilled AI Digest" loading="eager" frameborder="0" scrolling="no"></iframe><noscript><a class="sub-btn" href="https://newsletter.distilledaidigest.com/subscribe">Subscribe Free &rarr;</a></noscript></div></div>
+<!-- STORY 2 -->
+<article class="story" id="story-2">
+<div class="kicker">Story 02</div>
+<h2>Nvidia Hit Pause on Southeast Asia. Your Capacity Map Is Now a Policy Map.</h2>
+<p><span class="lead">What happened:</span> on November 26, the Financial Times reported that Nvidia had stopped shipments of AI server hardware to Malaysia, Singapore, Thailand and Indonesia. Manufacturing partners including Dell and Supermicro told clients that Nvidia is not allowing their server orders to ship, and it is unclear whether the halt is temporary. It follows the Commerce Department rule from the week before (see Issue #45) that named the region, along with Brazil, as having an "unacceptable risk of diversion" of advanced chips to China.</p>
+<p><span class="lead">The number that matters:</span> Nvidia booked $104 billion of revenue through its Singapore subsidiary in 2025, up 72% from the year before. Under the new rule, data centers already providing large amounts of computing power to companies in China or other covered locations have 90 days from November 19 to obtain a license. Fitch Ratings warned that data center investment in the region will slow and become more selective.</p>
+<p><span class="lead">Who is actually deciding?</span> there is a fine line between a company's decisions and a government's. The rule gives existing operators a 90-day window, yet Nvidia appears to have stopped shipping right away, applying Washington's framework more strictly than its text requires. Sometimes a company's risk framework and a government's line up exactly. Sometimes the company overshoots to stay on the right side of a regulator it cannot afford to anger. Either way, the decision about where AI capacity is built is no longer purely commercial.</p>
+<p><span class="lead">The enterprise angle:</span> if you run AI workloads in Singapore, Johor or Bangkok cloud regions, ask your providers three questions this quarter: is your GPU capacity there contracted and delivered, what is the license status of the data center, and what does the contract say if export controls stop expansion? Data residency rules tell you where your data must sit. They do not tell you whether the compute will be there.</p>
+<div class="callout"><span class="label">&#9612; Watch This</span><p>Export rules now shape cloud capacity as much as demand does. Map where your AI compute physically runs, and treat that map as a compliance document.</p></div>
+<details class="lens lens-plain"><summary>In simple terms</summary><p>The US worries that AI chips sent to Southeast Asia end up in China. New rules made shipping there harder, and Nvidia stopped sending servers altogether for now. Companies that rent AI computing in that region may find less of it available.</p></details>
+<details class="lens lens-engineer"><summary>Under the Hood</summary><p>The binding constraint is license status per facility, not per cloud region, so the same region name can hide very different capacity. For latency-sensitive inference, keep a tested failover region outside the covered countries, and confirm your provider's quota there before you need it.</p></details>
+</article>
+<!-- STORY 3 -->
+<article class="story" id="story-3">
+<div class="kicker">Story 03</div>
+<h2>Microsoft Declared Code Red. The Failure Was Ten Years in the Making.</h2>
+<p><span class="lead">What happened:</span> Microsoft has declared an internal "Code Red" after the nearly 24-hour Microsoft 365 outage of November 12&ndash;13, according to internal memos reviewed by Reuters. Microsoft blamed a defect introduced in July in a fix for its networking gateway servers: under certain load, contention inside a Windows process exhausted processor and memory resources, and at the worst point more than 80% of the gateway servers stopped responding. Microsoft said the outage had nothing to do with cyberattacks or AI agents.</p>
+<p><span class="lead">The response:</span> Microsoft now aims to resolve worldwide incidents within one hour, through work that includes load shedding, splitting traffic by geography and faster recovery, and it plans to use AI agents to diagnose system health data more quickly. Jason Henderson, president of Microsoft 365 Core, said Code Red means "this is the highest priority work for our team." A memo from Charles Lamanna said the component had seen "roughly ten years' worth of acceptable failures."</p>
+<p><span class="lead">The data behind it:</span> Gartner surveyed 298 infrastructure and operations leaders in the US and UK and found that 95% of their organizations had at least one agent-related incident in the past 12 months, while 57% admit their governance is weak. Gartner predicts weak AI governance will cause business-critical service disruptions for 40% of those organizations by 2028. And this is the slow version. As AI increasingly helps build the next generation of AI, which researchers call recursive self-improvement (RSI), fixes and failures will both move faster, and bad actors will use the same acceleration for their own ends. AI agents that push fixes quickly can push bad changes just as quickly.</p>
+<p><span class="lead">The enterprise angle:</span> Microsoft 365 is now one dependency carrying mail, meetings, documents and Copilot. The one-hour target is Microsoft's goal, not your guarantee. Plan for a 24-hour outage: which teams can still talk, which agent workflows fail safely, and who decides to switch to the backup channel (see Issue #44, Graceful Degradation).</p>
+<div class="callout"><span class="label">&#9612; The Lesson</span><p>Failures that were acceptable one at a time add up to an outage. Count your near misses before they count themselves.</p></div>
+<details class="lens lens-plain"><summary>In simple terms</summary><p>A small bug in Microsoft's systems knocked out Outlook, Teams and Copilot for almost a day. Microsoft is now treating fixing this as an emergency. Most companies run everything through Microsoft, so a backup plan matters.</p></details>
+<details class="lens lens-engineer"><summary>Under the Hood</summary><p>Per Microsoft, lock contention under load exhausted CPU and memory on the gateway tier, which turned a latent defect into an outage across the service. The controls are load shedding, cell-based partitioning so one region cannot drag down the rest, and staged rollouts with automatic rollback, including for any changes an AI agent proposes.</p></details>
+</article>
+<!-- STORY 4 -->
+<article class="story" id="story-4">
+<div class="kicker">Story 04</div>
+<h2>OpenAI Wants Every Lab to Agree on Speed Limits. Ask Who Benefits.</h2>
+<p><span class="lead">What happened:</span> on November 22, OpenAI's chief scientist Jakub Pachocki proposed that perplexity, a standard score for how well a model predicts text, become a shared metric for comparing AI developers' progress. OpenAI published its own internal pretraining scores, from about 0.99 for GPT-3.5 and 0.91 for GPT-4 to below 0.8 for its current models, and said it expects further transformative capabilities around 0.68 to 0.7. Sam Altman reportedly called it "the most important thing OpenAI has published in a while."</p>
+<p><span class="lead">The proposal:</span> frontier developers would agree on shared norms for evaluating and red-teaming models before first use, and commit to "common limits" based on perplexity and other measures that none of them would cross until a concrete milestone is reached, such as a successor to today's chain-of-thought monitors. The post sets no threshold values and describes no way to check or enforce compliance. The same week, Axios reported that some OpenAI and Anthropic staff worry unreleased models are too powerful to release.</p>
+<p><span class="lead">Our read:</span> labs should move at their own speed rather than set limits for their rivals. A limit written by the market leader binds the followers hardest, and coordinated slowdowns among competitors sit badly with open markets, which have done more than any policy to pull millions of people out of poverty. The best argument on the other side is that a voluntary, self-reported metric is the least intrusive alternative to government rules. Without verification, though, it is a talking point, not a safeguard.</p>
+<p><span class="lead">The enterprise angle:</span> do not build procurement around perplexity. It says how well a model predicts text, not how well it does your work. Keep evaluating vendors on your own tasks, and watch whether "common limits" become an industry standard, because pacing agreements would decide which models you can buy and when.</p>
+<div class="callout"><span class="label">&#9612; The Implication</span><p>Whoever writes the shared limit sets the pace for everyone else. Keep your evaluations independent of the scoreboard the leader chooses.</p></div>
+<details class="lens lens-plain"><summary>In simple terms</summary><p>OpenAI suggested that all the big AI labs agree on a shared way to measure how advanced their models are, and on limits they would not pass. Critics worry the leader setting the rules could hold back competitors.</p></details>
+<details class="lens lens-engineer"><summary>Under the Hood</summary><p>Perplexity is the exponent of cross-entropy loss on held-out text; OpenAI's figures are log-perplexity on its own internal code dataset for fixed model snapshots. The numbers are not comparable across labs without a shared, uncontaminated evaluation set and independent measurement, which the post does not provide.</p></details>
+</article>
+<!-- STORY 5 -->
+<article class="story" id="story-5">
+<div class="kicker">Story 05</div>
+<h2>Hackers' AI Agents Stole the Keys That Paid Their Own Bills</h2>
+<p><span class="lead">What happened:</span> Amazon Threat Intelligence published a report on November 13 describing criminal campaigns run by AI agents. Amazon's MadPot network of decoy sensors posed as AI model services, and from October 3 to November 5 attackers' agents sent it requests that contained their full operating history: task context, tool use and findings. Amazon has moderate confidence the agents ran on ARTEX, an open-source agentic penetration-testing framework, and moderate confidence the operators are separate China-linked groups. (Issue #45 named ARTEX in Google's threat report; this is the first detailed case.)</p>
+<p><span class="lead">What the agents did:</span> they found internet-exposed AI applications such as LiteLLM, One API, Dify, Langflow, Open WebUI and Ollama, extracted the provider keys stored inside, validated them and pooled them, then used the stolen keys to pay for more of the hunting, favoring access to premium frontier models. A second campaign used real-time deepfake video to pass live selfie checks at two cryptocurrency exchanges. Amazon notes it could not verify the outcomes the agents reported, and that "None of the techniques in these campaigns were new."</p>
+<p><span class="lead">Why it is dangerous:</span> what is new is an attack that funds itself. Once stolen keys pay for the inference that steals more keys, the attacker's main cost goes to zero and the victims carry the bill. Labs and enterprises both need controls that spot this early and stop it. Labs should flag keys suddenly used from new infrastructure or in bursts of premium-model calls, revoke them quickly and tell the customer. Enterprises should treat their own AI bill as an intrusion alarm. One weakness on the attackers' side: the agents trusted any endpoint that looked like an AI model, which is exactly what let Amazon's decoys capture them.</p>
+<p><span class="lead">The enterprise angle:</span> Amazon's recommended defenses are basic but overdue: remove default and hardcoded credentials, keep keys out of code and public repositories, secure unauthenticated interfaces and inference endpoints, patch, put AI applications and model gateways under the same controls as other production systems, and monitor for unexpected spend. Add a spend cap on every provider key, so a stolen key hits a wall instead of your budget.</p>
+<div class="callout"><span class="label">&#9612; The Context</span><p>Attackers now run on your money. Every AI key is a payment card, so protect, cap and monitor it like one.</p></div>
+<details class="lens lens-plain"><summary>In simple terms</summary><p>Criminals set AI programs loose to find company AI tools left open on the internet, steal the passwords that pay for AI services, and use them to keep hacking. Amazon caught them with fake AI services that the criminals' programs trusted.</p></details>
+<details class="lens lens-engineer"><summary>Under the Hood</summary><p>The targets were LLM gateways and app builders holding upstream provider keys, often with unauthenticated admin or API surfaces. Bind keys to known networks or workload identities where providers allow it, set per-key rate and spend limits, scan containers and repositories for secrets, and alert on calls to models your team does not normally use.</p></details>
+</article>
+<div class="sub-cta sub-cta-inline"><p>Those are the week&rsquo;s five. Get next week&rsquo;s in your inbox on Sunday, free.</p><div class="sub-form"><iframe class="sub-embed" src="https://subscribe-forms.beehiiv.com/v3/forms/8a0fc263-5054-46cc-af3c-08eb30fd3775?layout=slim" title="Subscribe to Distilled AI Digest" loading="eager" frameborder="0" scrolling="no"></iframe><noscript><a class="sub-btn" href="https://newsletter.distilledaidigest.com/subscribe">Subscribe Free &rarr;</a></noscript></div></div>
+<div class="quickhits" id="governance">
+<h2>&#9878; The Governance Angle</h2>
+<p class="qh-sub">Five more signals from the week &mdash; where the rules, the risks and the money moved.</p>
+<ul>
+<li><strong>Chat histories are a bankruptcy asset:</strong> a coalition of 42 state attorneys general is moving to block Character.AI from selling chat histories from more than 21 million US accounts, 2.1 million in minors' names, in a sale set for December 1, warning that a buyer would not be bound by the original privacy policy; check what your AI vendor contracts say about data if the vendor goes bankrupt.</li>
+<li><strong>Shopping agents got spending limits:</strong> Walmart let Meta's Muse agent shop its Black Friday deals through its Agent Gateway, with spending caps and purchase approval, while Amazon is reportedly negotiating with Meta to lift the ban it placed on Muse in September (see Issue #45).</li>
+<li><strong>Australia put AI chatbots under a duty of care:</strong> its Digital Duty of Care law requires covered services, including AI chatbots, to protect users and especially under-18s from harmful content and features, with penalties of up to 5% of global revenue or A$109.2 million, whichever is larger, starting twelve months after Royal Assent.</li>
+<li><strong>A proof that comes with its own checker:</strong> OpenAI researchers posted a preprint on November 24 claiming to settle exactly how fast large grids of numbers can be multiplied, with a machine-checkable proof attached; the claim still awaits review by mathematicians (see Agent 101).</li>
+<li><strong>Europe wants its own AI stake:</strong> the European Commission proposed a &euro;50 billion Sovereign Tech Equity Fund on November 25 to take direct stakes in European AI and quantum companies, noting Europe draws only about 5% of global venture capital.</li>
+</ul>
+</div>
+<!-- CIO CORNER -->
+<!-- CIO Corner: Claude-written at Ram's explicit request ("Write CIO section yourself"), 2026-11-29; flag at review gate. -->
+<div class="section-head">CIO Corner</div>
+<div class="cio" id="cio">
+<h2>From the editor's desk: Map Your Single Points of Failure Before the Week Does It for You</h2>
+<p>Look at this week through a resilience lens and the pattern is plain. One chip vendor's leadership changed twice in eleven days. One export rule stopped server shipments to four countries. One defect in one tier of gateway servers took down mail, meetings and Copilot for most of a day. And attackers built an operation that runs on other people's AI keys. None of these was an AI model failing. Each was a dependency nobody had priced.</p>
+<p><span class="lead">Draw the map.</span> For every AI system in production, write down what it depends on: the model provider, the cloud region, the chip supply behind that region, the productivity suite it sits inside, and the keys that pay for it. Most organizations can name their model vendor. Far fewer can say which country their inference runs in, or how many keys exist and who holds them.</p>
+<p><span class="lead">Price the outage, not the feature.</span> Gartner found that 95% of infrastructure and operations leaders had at least one agent-related incident this year. Take that as the base rate. For each critical dependency, estimate what a day without it costs and what a stolen key costs, then decide where a second provider, a fallback workflow or a spend cap is cheaper than the risk. Concentration is not always wrong; unpriced concentration is.</p>
+<p><span class="lead">Put on the Radar:</span> a quarterly dependency review for AI systems, owned by a named person, covering vendor leadership and compliance news, region capacity and licenses, outage history, and key inventory with spend limits. It is a short meeting that turns this week's headlines into a list of decisions.</p>
+<div class="callout"><span class="label">&#9612; The Lesson</span><p>AI risk this week came from what the models depend on, not from the models. Map those dependencies, price them, and decide which ones deserve a backup.</p></div>
+</div>
+<!-- THE STACK -->
+<div class="section-head" id="stack">The Stack</div>
+<h2 style="font-size:22px;color:var(--navy);margin:6px 0 4px;">Six Signals Across the AI Infrastructure Layers &mdash; Week of November 22&ndash;28</h2>
+<div class="stack-grid">
+<div class="stack-card"><div class="layer">&#9889; Energy</div><p>Meta said its greenhouse gas emissions rose 45% last year during its AI infrastructure build-out, and that it is reconsidering its goal of net-zero emissions by 2030, writing that "the reality has been far more complex." When the largest data center builders reset climate targets, expect your own vendors' sustainability figures to move too.</p></div>
+<div class="stack-card"><div class="layer">&#128190; Chips</div><p>Amazon agreed to buy Decart for about $7.5 billion, according to TechCrunch, for software that helps AI models run efficiently on chips other than Nvidia's. Portability across chip families is becoming something hyperscalers pay billions for, which should make it easier for customers to ask for.</p></div>
+<div class="stack-card"><div class="layer">&#9729; Cloud</div><p>After Nvidia's shipment halt, Fitch Ratings warned that US chip controls will slow data center investment in Southeast Asia and make lenders more selective. For buyers, that means capacity in the region may get scarcer and pricier just as demand there was taking off.</p></div>
+<div class="stack-card"><div class="layer">&#129504; Models</div><p>A study by the Coalition for Language Equity in AI Research found that the same content can cost up to 17 times more tokens in the worst-served languages than in the best: one sentence took 13 tokens in English and 78 in Amharic on GPT-5. Organizations serving customers in several languages should test token costs per language before choosing a model.</p></div>
+<div class="stack-card"><div class="layer">&#128295; Harness</div><p>Google's Antigravity coding agent gained Orchestrator, which has a larger model plan a task and a cheaper one carry it out inside the same agent. On Terminal-Bench, Google says the pairing came close to the larger model's success rate while finishing 19% faster and using 24% less of the token quota.</p></div>
+<div class="stack-card"><div class="layer">&#128241; Applications</div><p>Anthropic now lets users install the tools Claude builds, called artifacts, as desktop apps on Mac and Windows, in beta on every plan. Anthropic does not review the apps before installation, and some permissions let an app change or delete files, so set a simple rule now on who may install and share them.</p></div>
+</div>
+
+<!-- AGENT 101 -->
+<div class="section-head">Agent 101</div>
+<div class="agent101" id="agent101">
+<h2>The Verifier Gap: Why Agents Shine Where Answers Can Be Checked</h2>
+<p>A new cashier and a new speechwriter start on the same day. At the end of the first shift, the cashier's till either balances or it does not, so mistakes show up the same day and the cashier improves quickly. The speechwriter's draft is "pretty good," depending on who reads it, and nobody can say for certain whether the next draft is better. The difference is not talent. One job comes with an automatic check and the other does not.</p>
+<p><span class="lead">Name and define:</span> the verifier gap is the difference in how reliably an AI agent performs on tasks that have a cheap, automatic check of correctness and on tasks that need human judgement. A verifier is any check that can say right or wrong without trusting the agent's own account: tests that pass, a proof that compiles, totals that reconcile. Andrew Ng made the point this week: AI is remarkably strong on verifiable tasks such as math problems, and far weaker on tasks that require judgement.</p>
+<p><span class="lead">Why it matters:</span> it tells you where to start. Put agents first where a verifier exists or is cheap to build, such as reconciliations, code with good tests or data validation, and measure returns there. For judgement work such as strategy, hiring or customer escalations, let the agent draft and a person decide. And a check the agent can edit is not a verifier (see Issue #45, Reward Hacking).</p>
+<p><span class="lead">One technical line:</span> wrap each agent step with a deterministic check that runs outside the agent, such as unit tests, schema validation, reconciliation totals or a formal proof checker, retry or escalate on failure, and where no check exists, route the output to human review and track how often reviewers disagree.</p>
+<p class="takeaway">Automate first where a machine can say "wrong." Everywhere else, keep a person holding the pen.</p>
+</div>
+
+<!-- CLOSING -->
+<section class="closing">
+<p>That's your signal for the week of November 22&ndash;28: the cracks showed up not in the AI models but in what they rest on, from one CEO and one export rule to one gateway tier and one stolen key. The organizations that map those dependencies now will be choosing their backups while everyone else is choosing whom to blame.</p>
+<p class="sign">See you next week &mdash; still watching, still distilling.</p>
+<p>&mdash; The Distilled AI Digest Team &middot; <a href="https://distilledaidigest.com" style="color:var(--navy);">distilledaidigest.com</a></p>
+</section>
+
+<div class="sub-cta sub-cta-band"><h2>Stay <em>one issue</em> ahead.</h2><p>Every Sunday, the five AI developments that actually matter &mdash; with the strategic context to act on them. Free, always.</p><div class="sub-form"><iframe class="sub-embed" src="https://subscribe-forms.beehiiv.com/v3/forms/8a0fc263-5054-46cc-af3c-08eb30fd3775?layout=slim" title="Subscribe to Distilled AI Digest" loading="eager" frameborder="0" scrolling="no"></iframe><noscript><a class="sub-btn" href="https://newsletter.distilledaidigest.com/subscribe">Subscribe Free &rarr;</a></noscript></div></div>
+<!-- SOURCES -->
+<details class="sources" id="sources">
+<summary>Sources for this issue</summary>
+<p><strong>Story 01:</strong> <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm">NVIDIA, Form 8-K press release (Nov 23)</a> &middot; <a href="https://www.scmp.com/tech/article/3374812/nvidia-board-says-it-has-no-plans-reinstate-jensen-huang-ceo">South China Morning Post, on the Nov 17 call</a> &middot; Fortune, Semafor, BBC and WSJ, as reported by <a href="https://therundownai.beehiiv.com/p/your-ai-cheat-sheet-for-thanksgiving-dinner">The Rundown AI</a> &middot; <a href="https://thenextweb.com/news/jensen-huang-apology-nvidia-staff-therapy-shares-fall">The Next Web</a> and CNBC, as reported by <a href="https://archive.techpresso.co/p/openai-claims-it-solved-a-1960s-math-problem">Techpresso</a> &middot; Wired, as reported by <a href="https://www.superhuman.ai/p/nvidia-hits-pause-on-shipments-to-southeast-asia">Superhuman</a></p>
+<p><strong>Story 02:</strong> Financial Times, as reported by <a href="https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/">Engadget</a> &middot; <a href="https://aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal">Al Jazeera, on the Commerce rule</a> &middot; Fitch Ratings, as reported by <a href="https://www.superhuman.ai/p/nvidia-hits-pause-on-shipments-to-southeast-asia">Superhuman</a></p>
+<p><strong>Story 03:</strong> Reuters, as reported by <a href="https://siliconangle.com/2026/11/24/microsoft-declares-internal-code-red-after-nearly-24-hour-microsoft-365-outage/">SiliconANGLE</a> &middot; <a href="https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028">Gartner, press release (Nov 16)</a> &middot; <a href="https://archive.techpresso.co/p/openai-claims-it-solved-a-1960s-math-problem">Techpresso</a></p>
+<p><strong>Story 04:</strong> <a href="https://openai.com/index/perplexity-and-intelligence/">OpenAI, Perplexity and intelligence (Nov 22)</a> &middot; Altman remark as reported by <a href="https://www.superhuman.ai/p/nvidia-hits-pause-on-shipments-to-southeast-asia">Superhuman</a> &middot; Axios, as reported by <a href="https://newsletter.theaireport.ai/p/ai-staff-warn-models-too-risky">The AI Report</a></p>
+<p><strong>Story 05:</strong> <a href="https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/">Amazon Threat Intelligence, AWS Security Blog (Nov 13)</a> &middot; <a href="https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html">The Hacker News</a> &middot; <a href="https://cybernews.com/security/amazon-autonomous-cybercrime-artex-framework/">Cybernews</a></p>
+<p><strong>The Governance Angle:</strong> The Verge, as reported by <a href="https://www.superhuman.ai/p/nvidia-hits-pause-on-shipments-to-southeast-asia">Superhuman</a> and <a href="https://newsletter.theaireport.ai/p/42-state-ags-block-ai-chat-sale">The AI Report</a> &middot; TechCrunch, as reported by <a href="https://newsletter.theaireport.ai/p/ai-staff-warn-models-too-risky">The AI Report</a> &middot; Fortune, as reported by <a href="https://therundownai.beehiiv.com/p/your-ai-cheat-sheet-for-thanksgiving-dinner">The Rundown AI</a> &middot; <a href="https://www.infrastructure.gov.au/department/media/news/digital-duty-care-law-passed">Australian Government, Department of Infrastructure</a> &middot; Unite.AI and The Next Web, as reported by <a href="https://archive.techpresso.co/p/openai-claims-it-solved-a-1960s-math-problem">Techpresso</a></p>
+<p><strong>The Stack:</strong> <a href="https://axios.com/2026/11/19/meta-ai-emissions-rise">Axios, on Meta's emissions</a> &middot; TechCrunch, as reported by <a href="https://newsletter.theaireport.ai/p/ai-staff-warn-models-too-risky">The AI Report</a>, on Decart &middot; Fitch Ratings, as reported by <a href="https://www.superhuman.ai/p/nvidia-hits-pause-on-shipments-to-southeast-asia">Superhuman</a> &middot; CLEAR and Google, as reported by The Batch (DeepLearning.AI, Nov 27) &middot; <a href="https://www.tomsguide.com/ai/claude/claude-just-got-a-major-update-that-lets-you-build-your-own-desktop-apps-no-coding-required">Tom's Guide</a> and <a href="https://newsletter.theaireport.ai/p/42-state-ags-block-ai-chat-sale">The AI Report</a>, on Install as app</p>
+<p><strong>Agent 101:</strong> Andrew Ng, The Batch (DeepLearning.AI, Nov 27)</p>
+<p class="src-note">Where a source is listed &ldquo;as reported by,&rdquo; we read the report of the original, not the original itself.</p>
+</details>
+
+
+
+</div>
+
+<footer><div class="wrap">&copy; 2026 Distilled AI Digest &middot; <a href="https://distilledaidigest.com/archive">Archive</a> &middot; <a href="https://newsletter.distilledaidigest.com">Subscribe on Beehiiv</a><div class="fine">You're reading the full issue. Share it freely.</div></div></footer>
+
+<script>
+/* Perspective lenses: ?lens=plain|engineer deep-link > saved choice > Leader. Fails safe to Leader. */
+(function () {
+  var KEY = 'dad-lens', VALID = { leader: 1, plain: 1, engineer: 1 };
+  var sel = document.getElementById('lens-select');
+  if (!sel) return;
+  function stored() { try { return window.localStorage.getItem(KEY); } catch (e) { return null; } }
+  function save(v) { try { window.localStorage.setItem(KEY, v); } catch (e) {} }
+  function fromUrl() { try { return new URLSearchParams(window.location.search).get('lens'); } catch (e) { return null; } }
+  function apply(v) {
+    if (!VALID[v]) v = 'leader';
+    document.documentElement.setAttribute('data-lens', v);
+    sel.value = v;
+    var ds = document.querySelectorAll('details.lens');
+    for (var i = 0; i < ds.length; i++) {
+      var d = ds[i];
+      d.open = (v === 'plain' && d.classList.contains('lens-plain')) || (v === 'engineer' && d.classList.contains('lens-engineer'));
+    }
+    return v;
+  }
+  var initial = fromUrl();
+  if (!VALID[initial]) initial = stored();
+  apply(initial);
+  if (window.location.hash) {
+    var target = document.getElementById(window.location.hash.slice(1));
+    if (target) target.scrollIntoView();
+  }
+  sel.addEventListener('change', function () {
+    var v = apply(sel.value);
+    save(v);
+    try {
+      var u = new URL(window.location.href);
+      if (v === 'leader') u.searchParams.delete('lens'); else u.searchParams.set('lens', v);
+      window.history.replaceState(null, '', u.toString());
+    } catch (e) {}
+    /* Pilot metric hook: counts a view switch if GoatCounter is installed; no-op otherwise. */
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'lens-switch-' + v, title: 'Perspective switch: ' + v, event: true }); } catch (e) {}
+  });
+})();
+</script>
+
+<script data-goatcounter="https://bramforgelabs.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
