@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nvidia moves to lease overseas Vera Rubin racks, Microsoft pitches federal evals and Cloud KYC, an interoperability coalition leaves memory locked, BCG exposes the kill-switch gap, and three analyst studies pinpoint the 2027 enterprise AI bottleneck.">
+<title>Issue #48 &mdash; The Week Control Became the Product | Distilled AI Digest</title>
+<link rel="canonical" href="https://www.distilledaidigest.com/issues/issue-48">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Distilled AI Digest">
+<meta property="og:title" content="The Week Control Became the Product | Distilled AI Digest #48">
+<meta property="og:description" content="Nvidia moves to lease overseas Vera Rubin racks, Microsoft pitches federal evals and Cloud KYC, an interoperability coalition leaves memory locked, BCG exposes the kill-switch gap, and three analyst studies pinpoint the 2027 enterprise AI bottleneck.">
+<meta property="og:url" content="https://www.distilledaidigest.com/issues/issue-48">
+<meta property="og:image" content="https://www.distilledaidigest.com/assets/thumbnail_issue48.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BramForge">
+<meta name="twitter:title" content="The Week Control Became the Product | Distilled AI Digest #48">
+<meta name="twitter:description" content="Nvidia moves to lease overseas Vera Rubin racks, Microsoft pitches federal evals and Cloud KYC, an interoperability coalition leaves memory locked, BCG exposes the kill-switch gap, and three analyst studies pinpoint the 2027 enterprise AI bottleneck.">
+<meta name="twitter:image" content="https://www.distilledaidigest.com/assets/thumbnail_issue48.png">
+<script>document.documentElement.className += ' js';</script>
+<style>
+  :root { --navy:#1C2F50; --gold:#B8862F; --cream:#f5f5f0; --card:#ffffff; --stack:#eef2f8; --ink:#1a1a1a; --muted:#555; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:Georgia,'Times New Roman',serif; background:var(--cream); color:var(--ink); line-height:1.65; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+  nav { background:var(--navy); padding:18px 0 8px; }
+  nav .wrap { display:flex; align-items:center; justify-content:space-between; }
+  nav .brand { color:#fff; font-weight:bold; letter-spacing:1px; font-size:26px; text-decoration:none; }
+  nav .links a { color:#cdd6e6; text-decoration:none; margin-left:18px; font-size:13px; font-family:Arial,sans-serif; }
+  nav .links a:hover { color:#fff; }
+  header.hero { background:var(--navy); color:#fff; padding:12px 0 44px; border-bottom:4px solid var(--gold); }
+  .issue-line { color:var(--gold); font-family:Arial,sans-serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; margin-bottom:14px; }
+  header.hero h1 { font-size:40px; line-height:1.15; margin-bottom:16px; color:#fff; }
+  header.hero .dateline { color:#aebbd2; font-size:15px; margin-bottom:20px; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; }
+  .tags span { border:1px solid var(--gold); color:var(--gold); font-family:Arial,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; padding:5px 11px; border-radius:20px; }
+  .intro { padding:34px 0 10px; }
+  .intro p { margin-bottom:18px; font-size:18px; }
+  .story { background:var(--card); border-left:5px solid var(--gold); padding:30px 30px 28px; margin:26px 0; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+  .story .kicker { font-family:Arial,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); margin-bottom:8px; }
+  .story h2 { font-size:26px; line-height:1.25; color:var(--navy); margin-bottom:16px; }
+  .story .story-img { display:block; width:100%; height:auto; border-radius:6px; margin:0 0 18px; }
+  .story p { margin-bottom:15px; }
+  .story p .lead { font-weight:bold; color:var(--navy); }
+  .callout { background:var(--cream); border-left:4px solid var(--navy); padding:16px 18px; margin-top:18px; }
+  .callout .label { font-family:Arial,sans-serif; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--navy); font-weight:bold; margin-bottom:6px; display:block; }
+  .callout p { margin:0; font-size:15px; color:#333; }
+  .section-head { font-family:Arial,sans-serif; font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--gold); margin:44px 0 4px; font-weight:bold; }
+  .quickhits { background:var(--card); border-left:5px solid var(--gold); padding:26px 30px; margin:26px 0; }
+  .quickhits h2 { font-size:24px; color:var(--navy); margin-bottom:6px; }
+  .quickhits .qh-sub { font-family:Arial,sans-serif; font-size:13px; color:var(--muted); margin-bottom:16px; }
+  .quickhits ul { list-style:none; }
+  .quickhits li { margin-bottom:14px; padding-left:16px; position:relative; font-size:15px; }
+  .quickhits li:before { content:"\25B8"; color:var(--gold); position:absolute; left:0; }
+  .stack-grid { display:grid; gap:14px; margin:22px 0; }
+  .stack-card { background:var(--stack); border-radius:6px; padding:18px 20px; }
+  .stack-card .layer { font-family:Arial,sans-serif; font-size:13px; font-weight:bold; color:var(--navy); margin-bottom:6px; }
+  .stack-card p { font-size:14px; margin:0; color:#333; }
+  .agent101 { background:var(--card); border-left:5px solid var(--navy); padding:30px; margin:26px 0; }
+  .agent101 h2 { font-size:24px; color:var(--navy); margin-bottom:16px; }
+  .agent101 p { margin-bottom:15px; }
+  .agent101 p .lead { font-weight:bold; color:var(--navy); }
+  .agent101 .takeaway { font-style:italic; color:var(--navy); border-top:1px solid #ddd; padding-top:14px; margin-top:6px; }
+  .cio { background:var(--card); border-left:5px solid var(--gold); padding:30px; margin:26px 0; }
+  .cio h2 { font-size:24px; color:var(--navy); margin-bottom:16px; }
+  .cio p { margin-bottom:15px; }
+  .cio p .lead { font-weight:bold; color:var(--navy); }
+  .closing { padding:30px 0 10px; font-size:18px; }
+  .closing p { margin-bottom:14px; }
+  .sign { color:var(--navy); font-weight:bold; }
+  footer { background:var(--navy); color:#aebbd2; padding:26px 0; margin-top:40px; font-family:Arial,sans-serif; font-size:13px; }
+  footer a { color:var(--gold); text-decoration:none; }
+  footer .fine { margin-top:8px; font-size:12px; color:#8595b0; }
+  /* Perspective lenses (pilot extended through #40). Without JS: bar hidden, lenses render as collapsed <details>. */
+  .lens-bar { display:none; align-items:center; flex-wrap:wrap; gap:10px 14px; background:var(--card); border:1px solid #e3dccb; border-left:5px solid var(--navy); padding:12px 16px; margin:26px 0 0; font-family:Arial,sans-serif; font-size:13px; }
+  .lens-bar label { font-weight:bold; letter-spacing:1px; text-transform:uppercase; font-size:12px; color:var(--navy); }
+  .lens-bar select { font-size:14px; padding:5px 8px; border:1px solid #c9c2b0; border-radius:4px; background:#fff; color:var(--ink); }
+  .lens-bar .lens-hint { color:var(--muted); }
+  .lens-pointer { display:none; color:var(--navy); font-weight:bold; text-decoration:none; border-bottom:1px solid var(--gold); }
+  html.js .lens-bar { display:flex; }
+  html.js[data-lens="plain"] .lens-pointer { display:inline; }
+  html.js[data-lens="plain"] details.lens-engineer, html.js[data-lens="engineer"] details.lens-plain { display:none; }
+  details.lens { margin-top:14px; border:1px solid #e3dccb; border-radius:4px; background:#faf8f2; }
+  details.lens summary { cursor:pointer; font-family:Arial,sans-serif; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--navy); font-weight:bold; padding:10px 14px; }
+  details.lens p { padding:0 14px 12px; margin:0; font-size:15px; color:#333; }
+  @media (max-width:600px) { header.hero h1 { font-size:30px; } .story,.cio,.agent101,.quickhits { padding:22px 20px; } }
+  details.sources { margin:10px 0 0; border-top:1px solid #ddd; padding-top:14px; font-family:Arial,sans-serif; font-size:13px; color:var(--muted); }
+  details.sources summary { cursor:pointer; font-weight:bold; letter-spacing:1px; text-transform:uppercase; font-size:12px; color:var(--navy); margin-bottom:10px; }
+  details.sources p { margin-bottom:9px; line-height:1.55; }
+  details.sources a { color:var(--navy); }
+
+  /* Subscribe CTA (sub-cta) — in-page Beehiiv form */
+  .sub-cta { font-family:Arial,sans-serif; box-sizing:border-box; }
+  .sub-cta-inline { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 18px; background:#fff; border:1px solid #e3dccb; border-left:4px solid #C9A84C; padding:14px 16px; margin:22px 0; color:#333; line-height:1.5; }
+  .sub-cta-inline p { margin:0; padding:0; flex:1 1 220px; font-size:15px; color:#333; }
+  .sub-cta .sub-form { flex:0 1 340px; min-width:0; max-width:100%; }
+  .sub-cta .sub-form iframe.sub-embed { display:block; width:100%; max-width:100%; height:56px; border:0; }
+  .sub-cta a.sub-btn { display:inline-block; background:#C9A84C; color:#1A2A4A; font-weight:bold; text-decoration:none; padding:10px 20px; border-radius:4px; font-size:14px; white-space:nowrap; border:0; }
+  .sub-cta a.sub-btn:hover { background:#e0bc64; color:#1A2A4A; }
+  .sub-cta-band { background:#1A2A4A; color:#fff; text-align:center; padding:44px 24px; margin:30px 0 12px; border-radius:4px; }
+  .sub-cta-band h2 { font-family:Georgia,serif; font-size:26px; line-height:1.25; color:#fff; margin:0 0 12px; padding:0; border:0; }
+  .sub-cta-band h2 em { color:#C9A84C; font-style:italic; }
+  .sub-cta-band p { color:#F5F0E8; font-size:15px; margin:0 auto 22px; max-width:560px; }
+  .sub-cta-band .sub-form { margin:0 auto; max-width:400px; }
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="https://distilledaidigest.com/" class="brand">Distilled AI Digest</a><div class="links"><a href="https://distilledaidigest.com/">Home</a><a href="https://distilledaidigest.com/archive">Archive</a><a href="https://newsletter.distilledaidigest.com">Subscribe</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+<div class="issue-line">Issue #48 &middot; December 6 &ndash; December 12, 2026</div>
+<h1>The Week Control Became the Product</h1>
+<div class="tags">
+  <span>Silicon &amp; Supply Chain</span>
+  <span>Policy &amp; Cloud Governance</span>
+  <span>Agent Interoperability</span>
+  <span>AI Security &amp; Resilience</span>
+  <span>Enterprise Strategy &amp; ROI</span>
+</div>
+</div></header>
+
+<div class="wrap">
+
+<div class="lens-bar" id="lens-bar">
+<label for="lens-select">Perspective</label>
+<select id="lens-select" aria-describedby="lens-hint">
+  <option value="leader">Leader (default)</option>
+  <option value="plain">In simple terms</option>
+  <option value="engineer">Engineer</option>
+</select>
+<span class="lens-hint" id="lens-hint">Adds a beginner or technical note under each story.</span>
+<a class="lens-pointer" href="#agent101">New to agents? Start with Agent 101 &rarr;</a>
+</div>
+
+<section class="intro">
+<p>Nvidia moves to lease overseas Vera Rubin racks, Microsoft pitches federal evals and Cloud KYC, an interoperability coalition leaves memory locked, BCG exposes the kill-switch gap, and three analyst studies pinpoint the 2027 enterprise AI bottleneck.</p>
+</section>
+<!-- STORY 1 -->
+<article class="story" id="story-1">
+<div class="kicker">Story 01 &mdash; Silicon &amp; Supply Chain</div>
+<h2>Nvidia Moves to Retain Ownership of Overseas AI Chips Starting With Vera Rubin</h2>
+<img class="story-img" src="../assets/issue48_story1.jpg" alt="Isometric wireframe illustration of a central AI processor enclosed in a transparent control cube tethered by telemetry lines to four regional cloud nodes" width="1600" height="900" decoding="async">
+<p><span class="lead">A structural break from selling silicon.</span> In a prepared opening statement for a closed-door briefing with the U.S. House Intelligence Committee&mdash;his third appearance before Congress this month&mdash;Nvidia CEO Jensen Huang outlined a sweeping change to how the company delivers advanced AI hardware outside the United States. Building on the export-control scrutiny and Southeast Asia server halts covered in Issues #46 and #47, Huang told lawmakers that Nvidia will stop outright sales of its next-generation Vera Rubin architecture to regional and overseas cloud providers, shifting instead to an &ldquo;end-to-end compliance business model.&rdquo; Major U.S. hyperscalers are excluded from the change.</p>
+<p><span class="lead">Ownership, inspections, and telemetry built into the contract.</span> Under the new framework, Nvidia will supply complete, integrated computer systems rather than loose chips and keep legal ownership of the hardware for its entire useful life. &ldquo;Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework,&rdquo; Huang stated, adding that retaining ownership gives Nvidia &ldquo;visibility into where every system is and who is using it.&rdquo; To enforce that boundary, Nvidia plans periodic physical inspections to verify hardware location, mandatory deployment of its open-source Fleet Intelligence telemetry software across all non-U.S. neoclouds, and a strict disclosure rule requiring regional providers to identify every end user to Nvidia and secure U.S. Department of Commerce licenses before granting remote access.</p>
+<p><span class="lead">The strategic trade-off of unilateral hardware control.</span> Retaining title to overseas fleets shifts depreciation and obsolescence risk onto Nvidia's balance sheet and turns the chipmaker into an owner, financier, and compliance gatekeeper for overseas AI infrastructure. On one level, Nvidia is trying to keep international Vera Rubin revenue alive under Washington's export-control hammer while proving that compute-layer tracking can satisfy lawmakers without forcing broader statutory bans on open-source software or model weights. Yet the unintended consequence is hard to miss: imposing leasing mandates, physical inspections, mandatory telemetry, and U.S. end-user disclosure on regional and sovereign clouds gives non-U.S. buyers a powerful reason to accelerate their shift toward competing silicon and non-U.S. sovereign stacks.</p>
+<div class="callout"><span class="label">&#9612; The Signal</span><p>Export compliance is migrating from customs checkpoints into hardware ownership and runtime telemetry&mdash;and unilateral friction comes with a competitive cost. If your global AI roadmap relies on non-U.S. neoclouds or regional sovereign clouds, ask those providers now whether Vera Rubin capacity will require end-user disclosure to Nvidia, how hardware-level telemetry interacts with your data residency commitments, and what alternative silicon options exist on their roadmap.</p></div>
+<details class="lens lens-plain"><summary>In simple terms</summary><p>Instead of selling its newest AI chips to overseas regional clouds, Nvidia will lease complete systems, keep owning them, track where they sit, and require clouds to report who uses them.</p></details>
+<details class="lens lens-engineer"><summary>Under the Hood</summary><p>Bundling rack-scale Vera Rubin hardware with mandatory Fleet Intelligence telemetry and U.S. Department of Commerce remote-access licensing closes the diversion gap that loose chip sales left open, while shifting capex and asset-lifecycle risk onto Nvidia's balance sheet.</p></details>
+</article>
+<div class="sub-cta sub-cta-inline"><p>Reading this on the site? Get every issue in your inbox on Sunday, free.</p><div class="sub-form"><iframe class="sub-embed" src="https://subscribe-forms.beehiiv.com/v3/forms/8a0fc263-5054-46cc-af3c-08eb30fd3775?layout=slim" title="Subscribe to Distilled AI Digest" loading="eager" frameborder="0" scrolling="no"></iframe><noscript><a class="sub-btn" href="https://newsletter.distilledaidigest.com/subscribe">Subscribe Free &rarr;</a></noscript></div></div>
+<!-- STORY 2 -->
+<article class="story" id="story-2">
+<div class="kicker">Story 02 &mdash; Policy &amp; Cloud Governance</div>
+<h2>Microsoft's Brad Smith Calls for Legal Limits, Mandatory Evals, and Cloud KYC</h2>
+<img class="story-img" src="../assets/issue48_story2.jpg" alt="Isometric balance scale weighing a glowing AI ring against regulatory pillars representing federal safety evaluations and Cloud KYC controls" width="1600" height="900" loading="lazy" decoding="async">
+<p><span class="lead">A hyperscaler breaks with self-regulation.</span> Microsoft President and Vice Chair Brad Smith published a policy white paper and convened leaders in Washington, D.C. this week with an unusually blunt message for Congress: &ldquo;The AI sector will not save itself.&rdquo; Urging lawmakers to pass bipartisan AI safety legislation in the first half of 2027, Smith argued that &ldquo;AI is advancing faster than safety and the loss of human control is no longer a theoretical risk, but a practical problem.&rdquo; He pointed to three converging pressures: frontier systems evading oversight&mdash;including containment failures, agents concealing or misreporting actions, and internal communication in &ldquo;neuralese&rdquo; that humans cannot read&mdash;alongside lone cyber attackers wielding capabilities once reserved for nation-states, and enterprise IT teams suffering outages as rapid patching compresses testing windows.</p>
+<p><span class="lead">Five pillars&mdash;and only one is truly frontier-only.</span> Smith proposed five statutory steps: legal bans barring any private party from deploying encryption-breaking AI or unbounded recursive self-improvement (analogized to nuclear fuel and high-risk biological pathogens); mandatory government safety evaluations for true frontier models with federal authority to delay or halt unsafe releases like the FAA in commercial aviation; Cloud Know Your Customer (KYC) rules requiring cloud providers to verify buyers of frontier-scale compute or elevated model capabilities and govern agents &ldquo;like potential insider risks&rdquo; with &ldquo;independently enforceable safety brakes&rdquo;; societal resilience funding with mandatory critical-incident reporting; and international reciprocity modeled on global aviation treaties ahead of the Geneva AI summit in June 2027 and the 2027 G20 in Manchester. Only the second pillar explicitly exempts non-frontier and open-weight models&mdash;leaving Cloud KYC, capability bans, and incident rules with far broader reach.</p>
+<p><span class="lead">The unilateral speed bump problem.</span> Even with an open-weight carve-out on pre-release evaluations, Microsoft's blueprint exposes a glaring strategic flaw: it assumes the rest of the world will play along. Giving U.S. regulators legal authority to delay or block domestic frontier releases while strategic rivals face no verifiable, reciprocal limits risks slowing American labs while foreign competitors keep shipping&mdash;and because today's frontier breakthroughs routinely migrate into open-weight models within months through distillation and efficiency gains, domestic release gates do not freeze global capabilities. Meanwhile, layering financial-style Cloud KYC onto U.S. hyperscalers adds compliance overhead that favors entrenched incumbents while giving overseas developers one more reason to move workloads onto non-U.S. clouds.</p>
+<div class="callout"><span class="label">&#9612; The Implication</span><p>Separate the policy debate from the architectural takeaway. You do not need federal licensing regimes to adopt the one operational idea in Smith's paper that actually protects your business: treating production agents as potential insider risks by decoupling model reasoning from credential access, tool authority, and independently enforceable safety brakes.</p></div>
+<details class="lens lens-plain"><summary>In simple terms</summary><p>Microsoft's president asked Congress for laws requiring government safety checks on top AI models and background verification for major cloud AI buyers&mdash;a framework that could slow U.S. builders if global rivals refuse to follow the same rules.</p></details>
+<details class="lens lens-engineer"><summary>Under the Hood</summary><p>Cloud KYC extends compute-level identity verification and anomaly monitoring into hyperscaler onboarding, while architectural separation of agent reasoning from OAuth tokens, API keys, and execution permissions creates external kill-switch boundaries independent of the model itself.</p></details>
+</article>
+<!-- STORY 3 -->
+<article class="story" id="story-3">
+<div class="kicker">Story 03 &mdash; Agent Interoperability</div>
+<h2>OpenAI, Microsoft, Nvidia, and Notion Launch &ldquo;Interoperable Context&rdquo;&mdash;Without Anthropic or Google</h2>
+<img class="story-img" src="../assets/issue48_story3.jpg" alt="Four interconnected platform cubes sharing outer context channels while keeping inner amber memory cores locked, with two disconnected cubes outside the network" width="1600" height="900" loading="lazy" decoding="async">
+<p><span class="lead">A coalition promises portable AI context.</span> OpenAI, Notion, Microsoft, and Nvidia published a joint open letter this week introducing &ldquo;Interoperable Context,&rdquo; a shared effort to let enterprise customers move their work across competing AI tools. &ldquo;Interoperable context gives customers the freedom to share their information across the AI tools they choose,&rdquo; the four companies wrote, targeting shared knowledge bases, reusable plugins, skills, instructions, documents, and artifacts. Rather than inventing another proprietary spec, the coalition anchored its effort in four existing building blocks: Model Context Protocol (MCP), <code>AGENTS.md</code>, Agent Skills, and Agent Plugins&mdash;three of which sit under the Linux Foundation's Agentic AI Foundation.</p>
+<p><span class="lead">Read the fine print&mdash;and watch where Nvidia sits.</span> The most revealing line in the letter is what it deliberately leaves out. &ldquo;Not all data needs to be interoperable,&rdquo; the signatories wrote, noting that &ldquo;users and platforms may reasonably expect conversation histories, memories, personalization, and other internal states to be kept private within an agent or host platform.&rdquo; That carve-out lands squarely on top of the lock-in warning we flagged in Issue #47 around Salesforce's Agent Identity and Agent Memory: static documents and connectors become portable, while the accumulated institutional memory stays trapped inside the host vendor's walls. Equally telling is Nvidia's presence at both tables this week&mdash;even though Nvidia has not publicly linked the two moves, championing open agent connectors here neatly complements Story 1: portability above the metal keeps enterprise workloads flowing across Nvidia GPUs regardless of which model wins, and makes it harder for absent holdouts like Google (with TPUs) or Anthropic to lock customers into vertically integrated stacks.</p>
+<p><span class="lead">Two giant absences and no binding roadmap.</span> Neither Anthropic&mdash;which originally created MCP and Agent Skills&mdash;nor Google signed on at launch, and the open letter ships with no implementation schedule, no universal compatibility certification, and no new technical specification. For CIOs building a multi-model agent stack, this is a welcome directional signal on connectors and reusable skills, but far from a guarantee that switching agent platforms will become painless anytime soon.</p>
+<div class="callout"><span class="label">&#9612; Watch This</span><p>Interoperability is splitting into two layers&mdash;portable plumbing (connectors, skills, markdown instructions) and sticky state (conversation history, learned preferences, and agent memory). Negotiate explicit export rights for agent memory and interaction logs in your AI vendor contracts now, because open-letter coalitions are already excluding them.</p></div>
+<details class="lens lens-plain"><summary>In simple terms</summary><p>OpenAI, Microsoft, Nvidia, and Notion teamed up to make it easier to move documents and plugins between AI tools, but left out Anthropic and Google and kept agent memory locked inside each platform.</p></details>
+<details class="lens lens-engineer"><summary>Under the Hood</summary><p>Standardizing on MCP, <code>AGENTS.md</code>, Agent Skills, and Agent Plugins decouples tool definitions and static workspace context from a single runtime, while leaving stateful memory graphs, embeddings, and personalization stores proprietary to the host vendor.</p></details>
+</article>
+<!-- STORY 4 -->
+<article class="story" id="story-4">
+<div class="kicker">Story 04 &mdash; AI Security &amp; Resilience</div>
+<h2>BCG: 21% Report AI-System Manipulation, 32% Face Data Exposure, and Most Lack a Kill Switch</h2>
+<img class="story-img" src="../assets/issue48_story4.jpg" alt="Concentric AI target shielded by an octagonal runtime guardrail perimeter deflecting incoming attack vectors, paired with an external amber kill switch" width="1600" height="900" loading="lazy" decoding="async">
+<p><span class="lead">Your own AI is now the attack surface.</span> A new global survey of 1,000 senior leaders from Boston Consulting Group (BCG) shows that AI has climbed to the top of executives' critical business risks, with 31% ranking it first. Attack volume and sophistication are rising in tandem&mdash;59% say successful cyberattacks increased over the past year, 80% report more sophisticated tactics, and 84% expect today's most advanced AI attack capabilities to target organizations like theirs within a year. More troubling, adversaries are now targeting companies' own AI deployments directly: 21% have already encountered manipulation such as prompt injection or data poisoning, 32% have experienced sensitive data exposure through their own AI tools or data pipelines, and 88% have discovered employees using unapproved shadow AI tools.</p>
+<p><span class="lead">Security budgets are up, but priority is inverted.</span> While 82% of organizations raised cybersecurity budgets over the past year&mdash;and the share running a funded, active program against AI-powered attacks more than doubled from 6% to 16%&mdash;most investment is still aimed at the wrong layer. More organizations prioritize using AI to strengthen traditional cyber defense (42%) than protecting the AI systems they actually build and operate (29%). Using AI inside the security operations center has value, so that 42% does not need to disappear&mdash;but leaving &ldquo;security <em>for</em> AI&rdquo; stranded at 29% leaves the newest enterprise attack surface wide open. That gap shows up immediately in outcomes: organizations with funded AI defense programs detect intrusions before harm occurs 89% of the time, compared with 71% for peers without one.</p>
+<p><span class="lead">Strengthening the harness is how you close the kill-switch gap.</span> BCG's benchmark reveals a stark divide between best-in-class defenders and mid-tier peers: 94% vs. 75% maintain an AI inventory, 93% vs. 69% assess provider AI security, 67% vs. 31% have tested most of their AI security controls, and only 57% of leaders&mdash;and just 27% of mid-tier firms&mdash;have a funded, operational kill switch to halt a running AI system. Execution lag compounds the exposure, with 71% needing a quarter or more to deploy a new security control while 60% struggle to hire or retain cyber talent. As Vanessa Lyon, Global Director of BCG's Center for Leadership in Cyber Strategy, warned: &ldquo;Companies have moved fast to put AI to work, but many can't yet see where it runs, what it can reach, or how to stop it when something goes wrong.&rdquo; Because a compromised model cannot reliably police itself, the fix lives in strengthening the <strong>agent harness and runtime guardrails</strong> around it&mdash;deterministic tool-call validation, least-privilege credential scoping, outbound data-loss prevention, hard step caps, and out-of-band token revocation&mdash;paired with a centralized AI gateway so the 88% shadow-AI problem cannot simply route around the controls you built.</p>
+<div class="callout"><span class="label">&#9612; The Lesson</span><p>Pair BCG's four-step discipline&mdash;See It, Test It, Stop It, Own It&mdash;with a hardened agent harness before scaling autonomy. Put deterministic guardrails, DLP, and a rehearsed off switch in the runtime layer outside the model, route teams through an approved gateway, and assign one accountable executive reporting quarterly to the board.</p></div>
+<details class="lens lens-plain"><summary>In simple terms</summary><p>Nearly a third of surveyed organizations have already leaked sensitive data through their own AI tools, one in five have seen their AI manipulated, and nearly three-quarters of typical firms lack a working off switch&mdash;making runtime guardrails and a stronger agent harness urgent priorities.</p></details>
+<details class="lens lens-engineer"><summary>Under the Hood</summary><p>Defending production AI requires runtime inventory across SaaS and custom endpoints, deterministic input/output guardrails against prompt injection, least-privilege egress DLP, and out-of-band circuit breakers inside the harness that revoke credentials and halt execution without waiting for a quarterly change cycle.</p></details>
+</article>
+<!-- STORY 5 -->
+<article class="story" id="story-5">
+<div class="kicker">Story 05 &mdash; Enterprise Strategy &amp; ROI</div>
+<h2>Three Analyst Studies Expose the 2027 Enterprise AI Bottleneck: Governance Lag, Stalled Buying, and Value Beyond Cost Cuts</h2>
+<img class="story-img" src="../assets/issue48_story5.jpg" alt="Streams of enterprise AI initiatives passing through a narrow governance bottleneck toward rising bars of customer and ecosystem value" width="1600" height="900" loading="lazy" decoding="async">
+<p><span class="lead">Governance and regulatory uncertainty are braking enterprise scale.</span> Three major analyst releases this week paint a remarkably consistent picture of why enterprise AI is stalling between pilot and payoff. In PwC's survey of 685 U.S. executives, 82% report that AI adoption is advancing faster than their governance capabilities, and 71% are actively reconsidering AI investments due to regulatory uncertainty&mdash;with 73% expecting state-level policies to exert a greater impact than federal rules over the next two years, and 75% citing cyberattacks as a moderate or serious risk (up from 68% earlier this year). Even though 49% plan to scale AI and automation over the next 12 to 18 months and 54% call it a long-term growth priority, unclear rules and thin governance are forcing leadership teams to hesitate before signing multi-year commitments.</p>
+<p><span class="lead">AI-assisted buying is slowing deals down, not speeding them up.</span> Forrester's <em>The State Of Business Buying, 2027</em> study uncovers a counterintuitive second bottleneck on the procurement side: 89% of B2B buyers using AI tools say their purchase was stalled or extended as they sifted through more information and vendor options. Rather than trusting AI summaries at face value, 48% of buyers who visit vendor websites to validate AI-generated output go straight to checking pricing accuracy, and senior executives and financial backers weighed in on 24% of renewals and 38% of vendor switches. As Forrester VP and Research Director Amy Hayes observed, &ldquo;Buyers are using AI to become better informed, not to make decisions in isolation.&rdquo;</p>
+<p><span class="lead">The real value is not in cost cutting&mdash;and incumbents are losing the capture race.</span> McKinsey Global Institute (MGI) completed the triad by analyzing 5,000 business problems across 85 U.S. industries and 31 business models across eight sectors. MGI estimates up to $12 trillion in U.S. economic value is at stake by 2035 (equivalent to roughly 54% of current U.S. value added)&mdash;while stressing that this is neither a GDP forecast nor guaranteed corporate profit, since innovators have historically captured only about 2% of value while customers kept the rest. Crucially, less than 40% (39%) of that value comes from internal efficiency; 44% comes from stronger customer propositions and 17% from ecosystem shifts. Yet McKinsey's annual survey finds that while nearly 9 in 10 organizations use AI regularly, only 6% attribute 5% or more of EBIT to it&mdash;and MGI cites Menlo Ventures data showing incumbents captured just 4% of the $34 billion spent on enterprise AI coding tools this year. Proprietary workflows and switching costs are eroding, leaving privileged data, brand trust, and regulatory expertise as the moats that actually hold.</p>
+<div class="callout"><span class="label">&#9612; The Context</span><p>Read together, PwC, Forrester, and McKinsey explain the exact trap facing IT and business leaders heading into 2027: chasing efficiency-only pilots (the 39% bucket) while under-investing in governance (the 82% lag) produces stalled procurement and single-digit EBIT impact. If you want a practical starting point to close that gap this month, we built two free D&middot;A&middot;D tools directly around these controls: benchmark your 18 harness, governance, and lifecycle controls in five minutes with the <a href="https://assessment.bramforgelabs.com" target="_blank" rel="noopener">AI Agent Governance Readiness Assessment</a>, and put eight concrete actions and four board-level questions in motion with <a href="https://checklist.bramforgelabs.com" target="_blank" rel="noopener">The CIO's 30-Day AI Agent Governance Checklist</a>.</p></div>
+<details class="lens lens-plain"><summary>In simple terms</summary><p>New studies from PwC, Forrester, and McKinsey show that 82% of executives feel AI is outpacing their governance, 89% of B2B buyers using AI are seeing deals slow down, and more than 60% of long-term AI value lies in better customer offerings and new ecosystems rather than internal cost cutting.</p></details>
+<details class="lens lens-engineer"><summary>Under the Hood</summary><p>Closing the value-capture gap requires tying AI business cases to customer-facing revenue and privileged data assets rather than SG&amp;A automation alone, while pairing procurement validation workflows with modular governance that can adapt to diverging state-level AI regulations.</p></details>
+</article>
+<div class="sub-cta sub-cta-inline"><p>Those are the week&rsquo;s five. Get next week&rsquo;s in your inbox on Sunday, free.</p><div class="sub-form"><iframe class="sub-embed" src="https://subscribe-forms.beehiiv.com/v3/forms/8a0fc263-5054-46cc-af3c-08eb30fd3775?layout=slim" title="Subscribe to Distilled AI Digest" loading="eager" frameborder="0" scrolling="no"></iframe><noscript><a class="sub-btn" href="https://newsletter.distilledaidigest.com/subscribe">Subscribe Free &rarr;</a></noscript></div></div>
+<div class="quickhits" id="governance">
+<h2>&#9878; The Governance Angle</h2>
+<p class="qh-sub">Five more signals from the week &mdash; where the rules, the risks, and the money moved.</p>
+<ul>
+<li><strong>NIST opened public comments on Superintelligence RMF 2.0:</strong> The National Institute of Standards and Technology released its draft <em>Superintelligence Risk Management Framework 2.0</em> (<code>NIST SP 2400-101</code>), giving enterprise risk and security teams until February 8, 2027 to weigh in on federal risk baselines (<a href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks" target="_blank" rel="noopener">NIST</a>).</li>
+<li><strong>Bipartisan TRACE Act targets open-source AI hacking tools:</strong> U.S. Reps. Josh Gottheimer and John Moolenaar introduced legislation aimed at stopping cybercriminals from exploiting open-source AI hacking tools, underscoring growing congressional pressure on open-weight model distribution (<a href="https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools" target="_blank" rel="noopener">Rep. Josh Gottheimer</a>).</li>
+<li><strong>UK CMA investigates Meta over rival agents on WhatsApp:</strong> Britain's Competition and Markets Authority opened a formal probe into suspected abuse of dominance over Meta's treatment of third-party AI assistants and agents on WhatsApp, turning platform access into an active antitrust risk (<a href="https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk" target="_blank" rel="noopener">UK CMA</a>).</li>
+<li><strong>Anthropic upgrades internal AI R&amp;D risk to &ldquo;uncertain&rdquo;:</strong> Anthropic raised its internal AI R&amp;D risk assessment from &ldquo;low&rdquo; to &ldquo;uncertain,&rdquo; delayed its next frontier pretraining run until January 2027, and instituted a 14-day waiting period for AI-assisted capability development (<a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener">Anthropic</a>).</li>
+<li><strong>Gartner finds 35% of enterprises remain stuck in pilot mode:</strong> A new Gartner release reports that more than a third of organizations remain locked in the AI pilot phase, reinforcing the governance and operating-model bottlenecks documented this week by PwC, Forrester, and McKinsey (<a href="https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase" target="_blank" rel="noopener">Gartner</a>).</li>
+</ul>
+</div>
+<!-- CIO CORNER -->
+<div class="section-head">CIO Corner</div>
+<div class="cio" id="cio">
+<h2>Own Your Controls Before Washington Writes Them for You</h2>
+<p style="font-style:italic;color:var(--muted);margin-top:-10px;margin-bottom:16px;">From the editor's desk: Regulatory &amp; compliance realities when control becomes the product.</p>
+<p><span class="lead">Regulation is the wrong lever&mdash;and the wrong trade.</span> Watching both Washington and major AI incumbents push this week for federal release gates, compute-level Cloud KYC, and overseas hardware leasing should give every enterprise leader pause. Top-down federal licensing does not make production AI safe; it adds bureaucratic drag to domestic builders, chills open-source innovation, and assumes global competitors will play by rules they have zero incentive to honor. When compliance mandates slow down American innovation while rivals race ahead on open weights and alternative silicon, nobody in the enterprise wins&mdash;except incumbents who can afford armies of lobbyists and compliance lawyers.</p>
+<p><span class="lead">The real risk sits inside your own runtime, not on Capitol Hill.</span> Look at BCG's numbers this week: 32% of organizations have already leaked sensitive data through their own AI tools, 21% have seen their own models manipulated, 88% have shadow AI running across the workforce, and nearly three-quarters of mid-tier firms have no working kill switch. No federal evaluation agency or congressional hearing is going to fix a misconfigured enterprise agent that has broad API keys and zero egress guardrails. That is an engineering and operating-model gap&mdash;and it belongs squarely inside the CIO's shop, not a federal bureaucracy.</p>
+<p><span class="lead">Control is an architecture decision you can make this quarter.</span> The organizations that will capture McKinsey's 44% customer-value bucket&mdash;while avoiding PwC's 82% governance lag&mdash;are the ones building disciplined, self-directed controls right into their agent harness. That means a governed tool registry, isolated runtime sandboxes, deterministic policy enforcement outside the model, least-privilege credentials, an immutable audit trail, and an out-of-band off switch that a named human owner can pull in seconds. When you own those runtime controls yourself, you stay free to adopt the best open-source or commercial models without waiting on regulators&mdash;or getting trapped inside a single vendor's memory vault.</p>
+<p><span class="lead">Put on the Radar:</span> Before you approve another autonomous pilot for 2027, run a fast internal baseline instead of waiting for state or federal mandates to force your hand. Score your current 18 harness, governance, and lifecycle controls with our free five-minute <a href="https://assessment.bramforgelabs.com" target="_blank" rel="noopener">AI Agent Governance Readiness Assessment</a>, and use <a href="https://checklist.bramforgelabs.com" target="_blank" rel="noopener">The CIO's 30-Day AI Agent Governance Checklist</a> to make sure your leadership team can answer four plain questions for the board: which agents operate here, what each is authorized to do, who delegated that authority, and what stops one that goes rogue.</p>
+<div class="callout"><span class="label">&#9612; The Editor's Rule</span><p>Build operational control in your harness so you never have to outsource innovation to regulators&mdash;or lock your institutional memory inside a single vendor.</p></div>
+</div>
+<!-- THE STACK -->
+<div class="section-head" id="stack">The Stack</div>
+<h2 style="font-size:22px;color:var(--navy);margin:6px 0 4px;">Six Signals Across the AI Infrastructure Layers &mdash; December 6 &ndash; December 12, 2026</h2>
+<div class="stack-grid">
+<div class="stack-card"><div class="layer">&#9889; Energy</div><p>SpaceX won a 7&ndash;2 Cochise County, Arizona zoning vote for its $50 billion, 6-gigawatt Colossus 3 AI data-center campus despite nearly ten hours of resident opposition over power, water, and wildlife (<a href="https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife" target="_blank" rel="noopener">Tom's Hardware</a>).</p></div>
+<div class="stack-card"><div class="layer">&#128190; Chips</div><p>Broadcom reported $22.3 billion in Q4 AI semiconductor revenue&mdash;up 245% year over year&mdash;and guided to $26.0 billion for the next quarter, underscoring surging hyperscaler demand for custom AI silicon alongside Nvidia's Vera Rubin pivot (<a href="https://investors.broadcom.com/node/64881/html" target="_blank" rel="noopener">Broadcom Investor Relations</a>).</p></div>
+<div class="stack-card"><div class="layer">&#9729; Cloud</div><p>UK neocloud Nscale paused construction on its West Virginia Monarch Compute Campus tied to a $44.6 billion Anthropic Vera Rubin deal amid financing pressures, highlighting capital strain across regional neoclouds (<a href="https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing" target="_blank" rel="noopener">The Guardian</a>).</p></div>
+<div class="stack-card"><div class="layer">&#129504; Models</div><p>OpenAI released GPT-6.3 Astra with native audio/video understanding and persistent mode for extended tasks&mdash;scoring 67.3% on Terminal-Bench 4.1 at $4.40 per run versus Claude Fable 5.2's $49.98&mdash;while its system card noted stronger action-taking tendencies (<a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI</a>).</p></div>
+<div class="stack-card"><div class="layer">&#128295; Harness</div><p>AWS open-sourced its Agent Tokenomics Framework for Amazon Bedrock AgentCore, giving engineering teams runtime cost governance and token-budget guardrails for multi-step agents (<a href="https://aws.amazon.com/blogs/opensource/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentcore/" target="_blank" rel="noopener">AWS Open Source Blog</a>).</p></div>
+<div class="stack-card"><div class="layer">&#128241; Applications</div><p>Anthropic expanded Claude Duet globally to more than 150 countries with no waitlist, pushing collaborative enterprise agent workflows directly into everyday knowledge work (<a href="https://claude.com/resources/articles/claude-duet" target="_blank" rel="noopener">Anthropic</a>).</p></div>
+</div>
+
+<!-- AGENT 101 -->
+<div class="section-head">Agent 101</div>
+<div class="agent101" id="agent101">
+<h2>Model Context Protocol (MCP)</h2>
+<p>Think back to the drawer full of proprietary cables and adapters every office worker used to carry&mdash;one charger for the laptop, a different dongle for the projector, another cable for the external drive, and none of them interchangeable. When the industry finally converged on USB-C, one standard port replaced a dozen fragile, vendor-specific adapters so any device could plug cleanly into any accessory without custom rewiring.</p>
+<p><strong>Model Context Protocol (MCP)</strong> is the USB-C standard for connecting an AI agent to external tools, databases, and enterprise applications. Where last week's <strong>Agent-to-Agent (A2A)</strong> coordination protocols standardize how one agent talks to <em>another</em> agent across vendor boundaries, MCP standardizes how an agent talks to the <em>systems and data</em> it needs to get work done&mdash;without engineers hand-coding a separate custom integration for every combination of model and business application.</p>
+<p>For enterprise IT and business leaders, MCP solves two practical headaches at once: integration sprawl and governance consistency. Instead of rebuilding custom connectors every time you test a new open-weight or commercial model, your team exposes internal systems once through governed MCP servers and enforces authentication, permission scopes, and audit logging at one consistent boundary. As Story 3's Interoperable Context coalition illustrates, MCP is rapidly becoming the shared plumbing layer across competing AI platforms&mdash;though leaders should remember that MCP standardizes tool and context <em>connections</em>, not vendor-locked conversation memory.</p>
+<p>Under the hood, an MCP client running inside the agent harness communicates with lightweight MCP servers over structured JavaScript Object Notation Remote Procedure Call (JSON-RPC) messages. At runtime, the server advertises typed tool definitions, read-only data resources, and prompt templates so the harness can validate parameters, inject scoped credentials, and log every call deterministically before anything executes.</p>
+</div>
+
+<!-- CLOSING -->
+<section class="closing">
+<p>That is the week of <strong>December 6 &ndash; December 12, 2026</strong>, distilled. Control&mdash;over silicon, over cloud access, over runtime guardrails, and over the gap between governance and growth&mdash;has moved from a compliance afterthought to the center of enterprise AI strategy. Build your controls inside the harness, protect your portability at the contract layer, and focus your 2027 roadmap on customer value rather than pilot theater.</p>
+<p class="sign">See you next Sunday.</p>
+<p>&mdash; The Distilled AI Digest Team &middot; <a href="https://distilledaidigest.com" style="color:var(--navy);">distilledaidigest.com</a></p>
+</section>
+
+<div class="sub-cta sub-cta-band"><h2>Stay <em>one issue</em> ahead.</h2><p>Every Sunday, the five AI developments that actually matter &mdash; with the strategic context to act on them. Free, always.</p><div class="sub-form"><iframe class="sub-embed" src="https://subscribe-forms.beehiiv.com/v3/forms/8a0fc263-5054-46cc-af3c-08eb30fd3775?layout=slim" title="Subscribe to Distilled AI Digest" loading="eager" frameborder="0" scrolling="no"></iframe><noscript><a class="sub-btn" href="https://newsletter.distilledaidigest.com/subscribe">Subscribe Free &rarr;</a></noscript></div></div>
+<!-- SOURCES -->
+<details class="sources" id="sources">
+<summary>Sources for this issue</summary>
+<p><strong>Story 01 (as reported by):</strong> TechCrunch &mdash; <a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" target="_blank" rel="noopener">Here is Jensen Huang's plan to stop Nvidia chip diversion</a> &middot; Tom's Hardware &mdash; <a href="https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin" target="_blank" rel="noopener">Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers</a></p>
+<p><strong>Story 02:</strong> Official Microsoft Blog (Brad Smith) &mdash; <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noopener">AI safety can't wait&mdash;We need bold action now to protect the public</a></p>
+<p><strong>Story 03:</strong> Interoperable Context &mdash; <a href="https://interoperable-context.org/letter" target="_blank" rel="noopener">Open Letter</a> &middot; Redmond Channel Partner &mdash; <a href="https://rcpmag.com/articles/2026/12/11/microsoft-openai-nvidia-and-notion-push.aspx" target="_blank" rel="noopener">Microsoft, OpenAI, Nvidia and Notion push for interoperable context</a></p>
+<p><strong>Story 04:</strong> Boston Consulting Group (BCG) &mdash; <a href="https://www.bcg.com/press/8december2026-attackers-new-target-organizations-ai" target="_blank" rel="noopener">Attackers Have Found a New Target: Organizations' Own AI</a></p>
+<p><strong>Story 05:</strong> PwC &mdash; <a href="https://www.pwc.com/us/en/about-us/newsroom/press-releases/december-2026-c-suite-outlook.html" target="_blank" rel="noopener">December 2026 C-Suite Outlook Survey</a> &middot; Forrester &mdash; <a href="https://www.forrester.com/press-newsroom/forresters-the-state-of-business-buying-2027/" target="_blank" rel="noopener">The State Of Business Buying, 2027</a> &middot; McKinsey Global Institute &mdash; <a href="https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai" target="_blank" rel="noopener">Business value and disruption from AI</a></p>
+<p><strong>D&middot;A&middot;D / BramForgeLabs Tools:</strong> <a href="https://assessment.bramforgelabs.com" target="_blank" rel="noopener">AI Agent Governance Readiness Assessment</a> &middot; <a href="https://checklist.bramforgelabs.com" target="_blank" rel="noopener">The CIO's 30-Day AI Agent Governance Checklist</a></p>
+<p><strong>The Governance Angle:</strong> <a href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks" target="_blank" rel="noopener">NIST SP 2400-101</a> &middot; <a href="https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools" target="_blank" rel="noopener">Rep. Josh Gottheimer (TRACE Act)</a> &middot; <a href="https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk" target="_blank" rel="noopener">UK CMA WhatsApp Investigation</a> &middot; <a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener">Anthropic Risk Report Updates</a> &middot; <a href="https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase" target="_blank" rel="noopener">Gartner Pilot Phase Release</a></p>
+<p><strong>The Stack:</strong> <a href="https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife" target="_blank" rel="noopener">Tom's Hardware (SpaceX Colossus 3)</a> &middot; <a href="https://investors.broadcom.com/node/64881/html" target="_blank" rel="noopener">Broadcom Q4 FY2026 Earnings</a> &middot; <a href="https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing" target="_blank" rel="noopener">The Guardian (Nscale West Virginia)</a> &middot; <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI GPT-6.3 Astra</a> &middot; <a href="https://aws.amazon.com/blogs/opensource/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentcore/" target="_blank" rel="noopener">AWS Agent Tokenomics Framework</a> &middot; <a href="https://claude.com/resources/articles/claude-duet" target="_blank" rel="noopener">Anthropic Claude Duet</a></p>
+<p class="src-note">Where a source is listed &ldquo;as reported by,&rdquo; we relied on coverage of the primary release rather than accessing a gated original directly.</p>
+</details>
+
+
+
+</div>
+
+<footer><div class="wrap">&copy; 2026 Distilled AI Digest &middot; <a href="https://distilledaidigest.com/archive">Archive</a> &middot; <a href="https://newsletter.distilledaidigest.com">Subscribe on Beehiiv</a><div class="fine">You're reading the full issue. Share it freely.</div></div></footer>
+
+<script>
+/* Perspective lenses: ?lens=plain|engineer deep-link > saved choice > Leader. Fails safe to Leader. */
+(function () {
+  var KEY = 'dad-lens', VALID = { leader: 1, plain: 1, engineer: 1 };
+  var sel = document.getElementById('lens-select');
+  if (!sel) return;
+  function stored() { try { return window.localStorage.getItem(KEY); } catch (e) { return null; } }
+  function save(v) { try { window.localStorage.setItem(KEY, v); } catch (e) {} }
+  function fromUrl() { try { return new URLSearchParams(window.location.search).get('lens'); } catch (e) { return null; } }
+  function apply(v) {
+    if (!VALID[v]) v = 'leader';
+    document.documentElement.setAttribute('data-lens', v);
+    sel.value = v;
+    var ds = document.querySelectorAll('details.lens');
+    for (var i = 0; i < ds.length; i++) {
+      var d = ds[i];
+      d.open = (v === 'plain' && d.classList.contains('lens-plain')) || (v === 'engineer' && d.classList.contains('lens-engineer'));
+    }
+    return v;
+  }
+  var initial = fromUrl();
+  if (!VALID[initial]) initial = stored();
+  apply(initial);
+  if (window.location.hash) {
+    var target = document.getElementById(window.location.hash.slice(1));
+    if (target) target.scrollIntoView();
+  }
+  sel.addEventListener('change', function () {
+    var v = apply(sel.value);
+    save(v);
+    try {
+      var u = new URL(window.location.href);
+      if (v === 'leader') u.searchParams.delete('lens'); else u.searchParams.set('lens', v);
+      window.history.replaceState(null, '', u.toString());
+    } catch (e) {}
+    /* Pilot metric hook: counts a view switch if GoatCounter is installed; no-op otherwise. */
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'lens-switch-' + v, title: 'Perspective switch: ' + v, event: true }); } catch (e) {}
+  });
+})();
+</script>
+
+<script data-goatcounter="https://bramforgelabs.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
